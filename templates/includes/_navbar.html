@@ -1,0 +1,44 @@
+<nav class="navbar navbar-color">
+  <!-- Profile pic -->
+  <div class="navbar-profile">
+    <a class="navbar-brand navbar-text" href="/"><img src="{{ url_for('static', filename='img/profile.png') }}"></a>
+  </div>
+  <div class="navbar-title">
+    <p>{Username}</p>
+  </div>
+  <!-- Links -->
+  <div class="container-fluid navbar-contents">
+    <ul class="navbar-nav">
+      <a class="nav-link navbar-text" href="/">
+        <li class="nav-item">
+          Dashboard
+        </li>
+      </a>
+
+      <a class="nav-link navbar-text" href="#">
+        <li class="nav-item">
+          Assets
+        </li>
+      </a>
+
+      <a class="nav-link navbar-text" href="#">
+        <li class="nav-item">
+          Reports
+        </li>
+      </a>
+
+      <a class="nav-link navbar-text" href="#">
+        <li class="nav-item">
+          Manage Users
+        </li>
+      </a>
+
+      <a class="nav-link navbar-text" href="#">
+        <li class="nav-item">
+          Audit Log
+        </li>
+      </a>
+      
+    </ul>
+  </div>
+</nav>

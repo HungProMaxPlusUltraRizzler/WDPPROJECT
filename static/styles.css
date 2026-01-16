@@ -1,0 +1,117 @@
+/*Main stylesheet of site*/
+
+/*General*/
+body {
+    background-color: #39414c;
+    color: white;
+    overflow: hidden;
+}
+
+.main-content{
+    margin-left: calc(120px + 6.2vw);
+    background-color: #39414c;
+    width: 200px;
+}
+
+::-webkit-scrollbar{
+    background-color: #1a1e22;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #2f3740;
+}
+
+
+
+
+
+/*Styles for navbar*/
+
+/*navbar header*/
+.navbar{
+    width: calc(125px + 6.2vw);
+    height: 100%;
+    position: fixed;
+    top:0;
+    padding: 30px 0 0 0;
+    display: table;
+    border-right: solid 10px;
+    border-color:#2f3740;
+}
+
+.navbar-color{
+    background-color: #1d242c;
+}
+
+
+.navbar-text{
+    color: white;
+}
+
+.navbar-profile{
+    height:95px;
+    width: 100%;
+}
+
+.navbar-brand{
+    margin: auto;
+    width: 67px;
+    height: 67px;
+    display: block;
+    padding: 0;
+}
+
+.navbar-brand img{
+    height: 100%;
+    width: 100%;
+}
+
+.navbar-title{
+    height: 50px;
+    width: 100%;
+    background-color: #39414c;
+    padding:12px;
+}
+
+.navbar-title p{
+    width: fit-content;
+    height: fit-content;
+    display: block;
+    margin: auto;
+}
+
+/*navbar navs*/
+.navbar-contents{
+    height: fit-content;
+    width: 100%;
+    padding-left: 35px;
+}
+
+.navbar-nav{
+    width: 100%;
+}
+.nav-link{
+    padding:0;
+}
+.navbar-nav .nav-item{
+    padding: 15px 5px;
+    margin: 0 0 0 5px;
+    height: 50px;
+    width: 100%;
+}
+
+.dropdown-menu{
+    background-color: #1d242c;
+}
+
+
+/* Styles for title*/
+.title{
+    height: 100px; 
+    width: 100%; 
+    background-color: #1d242c;
+    padding-left: calc(125px + 6.2vw);
+    padding-top: 28px;
+    font-weight: bold;
+    font-size: 27px;
+    text-align: center;
+}
